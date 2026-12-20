@@ -6,11 +6,17 @@ Internet Archive scan of its page.
 
 **Site:** https://jimclifford.ca/the_economist/
 
-- 382 issues: 1 January 1870, and January 1908 to April 1915.
-- 23,687 articles, found from each issue's own table of contents: leaders, Notes on Business and
-  Finance, Foreign and Colonial Correspondence, letters, reviews, company meetings, trade reports.
-- Each article is tagged with the commodities and places it names, with an index page for each.
-- Search over titles, tags and dates.
+This repository is the hub: the issue calendar, full-text search, the commodity and place pages, and the
+shared CSS and JavaScript. The issues and articles live in one repository per period, each with its own
+search index, which the search page queries together:
+
+- [the_economist_1870_1889](https://github.com/jburnford/the_economist_1870_1889)
+- [the_economist_1908_1925](https://github.com/jburnford/the_economist_1908_1925)
+- the_economist_1843_1869 and the_economist_1890_1907 follow when those years are read.
+
+Now 382 issues (1 January 1870, and January 1908 to April 1915) and 23,687 articles: leaders, Notes on
+Business and Finance, Foreign and Colonial Correspondence, letters, reviews, company meetings, trade
+reports. Each article is tagged with the commodities and places it names.
 
 The text is machine OCR (Chandra 2) and has not been checked by hand. Figures in tables are not
 reproduced and should be read from the scan. Tags are finding aids, not findings.

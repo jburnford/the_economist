@@ -57,6 +57,9 @@ border-top:1px solid var(--rule);padding-top:.8rem}
 border:1px solid var(--rule);border-radius:.3rem;background:#fff}
 .search-box input[type=search]{flex:1;min-width:16rem}
 .result{padding:.55rem 0;border-bottom:1px dotted var(--rule)}.result .small{display:block}
+#search{--pagefind-ui-primary:var(--accent);--pagefind-ui-text:var(--ink);--pagefind-ui-background:#fff;
+--pagefind-ui-border:var(--rule);--pagefind-ui-tag:var(--mark);--pagefind-ui-font:var(--sans);margin-top:1rem}
+#search mark{background:var(--mark);color:inherit}
 .warn{font-family:var(--sans);font-size:.82rem;background:var(--mark);padding:.5rem .8rem;border-radius:.3rem}
 @media (max-width:900px){.reader{grid-template-columns:1fr}.reader .scan{position:relative;top:0;height:80vh}
 .reader .text{justify-self:stretch;padding:1.2rem}}

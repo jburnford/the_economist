@@ -1,25 +1,10 @@
 
-(async function(){
-  const q=document.getElementById('q'), sec=document.getElementById('sec'), y0=document.getElementById('y0'),
-        out=document.getElementById('out'), count=document.getElementById('count');
-  const res=await fetch('data/articles.json'); const data=await res.json();
-  const S=data.sections, A=data.articles;
-  const params=new URLSearchParams(location.search); q.value=params.get('q')||''; sec.value=params.get('s')||'';
-  y0.value=params.get('y')||'';
-  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
-  function run(){
-    const terms=norm(q.value).split(/\s+/).filter(Boolean), s=sec.value, y=y0.value;
-    const hits=[];
-    for(const a of A){
-      if(s && a.s!==s) continue; if(y && !a.d.startsWith(y)) continue;
-      const hay=norm(a.t+' '+a.k+' '+a.x);
-      if(terms.every(t=>hay.includes(t))) hits.push(a);
-      if(hits.length>=500) break;
-    }
-    count.textContent=(hits.length>=500?'500+':hits.length)+' articles';
-    out.innerHTML=hits.map(a=>'<div class="result"><a href="a/'+a.u+'.html">'+a.t+'</a>'+
-      '<span class="small">'+a.dn+' · '+S[a.s]+(a.p?' · p. '+a.p:'')+(a.k?' · '+a.k:'')+'</span></div>').join('');
-    history.replaceState(null,'','?'+new URLSearchParams({q:q.value,s:s,y:y}).toString());
-  }
-  [q,sec,y0].forEach(e=>e.addEventListener('input',run)); run();
+(function(){
+  const el=document.getElementById('search'); if(!el || !window.PagefindUI) return;
+  const b=JSON.parse(el.dataset.bundles);           // period sites with an index, latest first
+  const ui=new PagefindUI({element:'#search', bundlePath:'/'+b[0]+'/pagefind/', baseUrl:'/'+b[0]+'/',
+    mergeIndex:b.slice(1).map(s=>({bundlePath:'/'+s+'/pagefind/', baseUrl:'/'+s+'/'})),
+    showImages:false, showSubResults:true, excerptLength:40, pageSize:10, resetStyles:false,
+    translations:{placeholder:'Search the text of every article'}});
+  const q=new URLSearchParams(location.search).get('q'); if(q) ui.triggerSearch(q);
 })();
