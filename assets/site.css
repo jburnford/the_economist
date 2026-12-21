@@ -29,7 +29,7 @@ h2{font-size:1.5rem;line-height:1.2;margin:2.4rem 0 .8rem;font-weight:700;color:
 h3{font-size:1.05rem;margin:1.4rem 0 .4rem;font-weight:700;color:var(--title)}
 .meta,.small{font-size:.85rem;color:var(--muted)}
 .lede{font-size:1.15rem;color:var(--ink);margin-top:0;max-width:64ch}
-ul.plain{list-style:none;padding:0;margin:0}ul.plain li{padding:.3rem 0;border-bottom:1px solid var(--rule)}
+ul.plain{list-style:none;padding:0;margin:0}ul.ranked .rank{display:inline-block;min-width:3.2em;color:var(--muted,#666);font-variant-numeric:tabular-nums}ul.plain li{padding:.3rem 0;border-bottom:1px solid var(--rule)}
 /* calendar: each year a line, each issue a stop on it */
 .years{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1.6rem 2rem;align-items:start}
 .year{position:relative;padding-left:1.9rem}
