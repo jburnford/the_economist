@@ -7,11 +7,12 @@ Internet Archive scan of its page.
 **Site:** https://jimclifford.ca/the_economist/
 
 This repository is the hub: the issue calendar, full-text search, the commodity and place pages, and the
-shared CSS and JavaScript. The issues and articles live in one repository per period, each with its own
-search index, which the search page queries together:
+shared CSS and JavaScript. The issues and articles live in one repository per period, and each period's search index in a repository of
+its own beside it (so that pages and index each stay under the 1 GB GitHub Pages limit); the search page queries
+the indexes together:
 
-- [the_economist_1870_1889](https://github.com/jburnford/the_economist_1870_1889)
-- [the_economist_1908_1925](https://github.com/jburnford/the_economist_1908_1925)
+- [the_economist_1870_1889](https://github.com/jburnford/the_economist_1870_1889), index in [the_economist_1870_1889_search](https://github.com/jburnford/the_economist_1870_1889_search)
+- [the_economist_1908_1925](https://github.com/jburnford/the_economist_1908_1925), index in [the_economist_1908_1925_search](https://github.com/jburnford/the_economist_1908_1925_search)
 - the_economist_1843_1869 and the_economist_1890_1907 follow when those years are read.
 
 Now 382 issues (1 January 1870, and January 1908 to April 1915) and 23,687 articles: leaders, Notes on
