@@ -2,14 +2,19 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page not found · The Economist: a reading edition</title>
+<link rel="preload" href="/the_economist/assets/fonts/AtkinsonHyperlegibleNext-Regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/the_economist/assets/site.css">
+<script>(function(){var s=null;try{s=localStorage.getItem('tube-mode')}catch(e){}if(s==='dark'||(!s&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')})();</script>
 </head><body>
-<header class="site"><a class="brand" href="/the_economist/">The Economist: a reading edition</a>
-<nav><a href="/the_economist/">Issues</a><a href="/the_economist/search.html">Search</a><a href="/the_economist/commodities.html">Commodities</a>
-<a href="/the_economist/places.html">Places</a><a href="/the_economist/about.html">About</a></nav></header>
+<header class="site"><a class="brand" href="/the_economist/"><i aria-hidden="true"></i><span>The Economist: a reading edition
+<small>Global Ghost Acres</small></span></a>
+<nav aria-label="Site"><a href="/the_economist/">Issues</a><a href="/the_economist/search.html">Search</a><a href="/the_economist/commodities.html">Commodities</a>
+<a href="/the_economist/places.html">Places</a><a href="/the_economist/about.html">About</a>
+<button class="mode" id="mode" type="button" aria-pressed="false">Dark mode</button></nav></header>
 <main class="page"><h1>Page not found</h1>
 <p>Try the <a href="/the_economist/">list of issues</a> or <a href="/the_economist/search.html">search</a>.</p></main>
 <script>(function(){const m=location.pathname.match(/^\/the_economist\/(a|issues)\/(\d{4})(.*)$/); if(!m) return;
 for(const [s,e,p] of [[1843, 1869, "the_economist_1843_1869"], [1870, 1889, "the_economist_1870_1889"], [1890, 1907, "the_economist_1890_1907"], [1908, 1925, "the_economist_1908_1925"]]) if(+m[2]>=s&&+m[2]<=e){location.replace('/'+p+'/'+m[1]+'/'+m[2]+m[3]); return;}})();</script>
+<script src="/the_economist/assets/mode.js"></script>
 
 </body></html>
